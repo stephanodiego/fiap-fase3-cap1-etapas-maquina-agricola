@@ -1,0 +1,11 @@
+farm_id,region,crop_type,soil_moisture_%,soil_pH,temperature_°C,rainfall_mm,humidity_%,sunlight_hours,irrigation_type,fertilizer_type
+FARM0001,North India,Wheat,35.95,5.99,17.79,75.62,77.03,7.27,None,Organic
+FARM0002,South USA,Soybean,29.14,7.24,30.81,61.13,55.67,6.81,Drip,Inorganic
+FARM0003,South USA,Wheat,32.76,7.16,27.39,265.43,68.87,8.32,Sprinkler,Mixed
+FARM0004,Central USA,Maize,17.33,6.03,33.78,212.01,75.4,5.03,Sprinkler,Organic
+FARM0005,Central USA,Cotton,18.74,5.58,28.84,238.99,83.6,6.42,Sprinkler,Mixed
+FARM0006,Central USA,Wheat,19.71,6.12,28.87,223.95,84.93,7.93,Sprinkler,Mixed
+FARM0007,North India,Soybean,36.28,7.84,28.18,183.38,47.91,4.52,Manual,Mixed
+FARM0008,East Africa,Maize,27.01,5.72,22.65,296.33,80.44,5.04,Sprinkler,Inorganic
+FARM0009,Central USA,Soybean,34.25,6.54,29.18,184.86,55.57,5.91,Manual,Inorganic
+FARM0010,East Africa,Rice,16.69,6.92,16.13,66.83,45.51,5.21,Manual,Inorganic
